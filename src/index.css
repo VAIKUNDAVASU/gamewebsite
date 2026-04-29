@@ -1,0 +1,42 @@
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #050816;
+}
+
+/* FULL PAGE LAYOUT */
+
+.page-wrapper{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CONTENT */
+
+.main-content{
+  flex: 1;
+  padding-top: 90px;
+}
+
+/* NAVBAR FIX */
+
+.navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* FOOTER FIX */
+
+footer{
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+}

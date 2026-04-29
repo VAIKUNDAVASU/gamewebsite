@@ -1,0 +1,283 @@
+/* Tournament.css */
+
+.tournament-section{
+
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 100px 80px;
+
+  background:
+    linear-gradient(to bottom, #050816, #0b1023);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* TITLE */
+
+.tournament-title{
+
+  color: white;
+  font-size: 60px;
+
+  margin-bottom: 70px;
+
+  text-align: center;
+}
+
+.tournament-title span{
+
+  color: #ff00ff;
+
+  text-shadow:
+    0 0 10px #ff00ff,
+    0 0 20px #ff00ff,
+    0 0 40px #ff00ff;
+}
+
+/* CARD */
+
+.tournament-card{
+
+  width: 100%;
+  max-width: 1300px;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(0,247,255,0.3);
+
+  border-radius: 25px;
+
+  padding: 60px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 0 20px rgba(0,247,255,0.2);
+}
+
+/* LEFT */
+
+.left-content{
+  flex: 1;
+}
+
+.live-text{
+
+  color: #00f7ff;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+    0 0 10px #00f7ff;
+}
+
+.left-content h2{
+
+  color: white;
+  font-size: 60px;
+
+  margin-bottom: 25px;
+}
+
+.desc{
+
+  color: #c7c7c7;
+
+  line-height: 1.8;
+
+  font-size: 18px;
+
+  margin-bottom: 35px;
+}
+
+/* PRIZE BOX */
+
+.prize-box{
+
+  width: 280px;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background: rgba(255,0,255,0.08);
+
+  border: 1px solid #ff00ff;
+
+  margin-bottom: 35px;
+
+  box-shadow:
+    0 0 15px rgba(255,0,255,0.4);
+}
+
+.prize-box h3{
+
+  color: white;
+
+  margin-bottom: 15px;
+}
+
+.prize-box span{
+
+  color: #ff00ff;
+
+  font-size: 36px;
+  font-weight: bold;
+
+  text-shadow:
+    0 0 15px #ff00ff;
+}
+
+/* BUTTON */
+
+.register-btn{
+
+  padding: 16px 40px;
+
+  border: none;
+
+  background: #00f7ff;
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+
+  box-shadow:
+    0 0 20px #00f7ff;
+}
+
+.register-btn:hover{
+
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 30px #00f7ff,
+    0 0 60px #00f7ff;
+}
+
+/* RIGHT */
+
+.right-content{
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.countdown-title{
+
+  color: white;
+
+  font-size: 28px;
+
+  margin-bottom: 35px;
+
+  text-align: center;
+}
+
+/* COUNTDOWN */
+
+.countdown{
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 25px;
+}
+
+/* TIME BOX */
+
+.time-box{
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(0,247,255,0.3);
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  text-align: center;
+
+  transition: 0.4s ease;
+}
+
+.time-box:hover{
+
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 0 20px #00f7ff;
+}
+
+.time-box h2{
+
+  color: #00f7ff;
+
+  font-size: 50px;
+
+  margin-bottom: 10px;
+
+  text-shadow:
+    0 0 15px #00f7ff;
+}
+
+.time-box p{
+
+  color: white;
+
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px){
+
+  .tournament-card{
+
+    flex-direction: column;
+
+    padding: 40px 25px;
+  }
+
+  .left-content h2{
+    font-size: 42px;
+  }
+
+  .tournament-title{
+    font-size: 42px;
+  }
+
+  .countdown{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 600px){
+
+  .countdown{
+    grid-template-columns: 1fr;
+  }
+
+  .tournament-section{
+    padding: 80px 20px;
+  }
+}

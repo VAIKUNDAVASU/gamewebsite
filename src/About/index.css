@@ -1,0 +1,197 @@
+.about-section{
+
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 100px 80px;
+
+  background:
+    linear-gradient(to bottom, #09111f, #050816);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+.about-left{
+  flex: 1;
+}
+
+.about-top-text{
+
+  color: #00f7ff;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+    0 0 10px #00f7ff;
+}
+
+.about-left h1{
+
+  color: white;
+
+  font-size: 70px;
+
+  line-height: 1.2;
+
+  margin-bottom: 30px;
+}
+
+.about-left h1 span{
+
+  color: #ff00ff;
+
+  text-shadow:
+    0 0 10px #ff00ff,
+    0 0 20px #ff00ff,
+    0 0 40px #ff00ff;
+}
+
+.about-desc{
+
+  color: #cfcfcf;
+
+  font-size: 18px;
+
+  line-height: 1.9;
+
+  margin-bottom: 40px;
+
+  max-width: 650px;
+}
+
+
+.about-btn{
+
+  padding: 16px 38px;
+
+  border: none;
+
+  background: #00f7ff;
+
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+
+  box-shadow:
+    0 0 20px #00f7ff;
+}
+
+.about-btn:hover{
+
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 30px #00f7ff,
+    0 0 60px #00f7ff;
+}
+
+
+.about-right{
+
+  flex: 1;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 30px;
+}
+
+.stat-card{
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,0,255,0.25);
+
+  border-radius: 25px;
+
+  padding: 40px 25px;
+
+  text-align: center;
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.5s ease;
+
+  box-shadow:
+    0 0 15px rgba(255,0,255,0.15);
+}
+
+.stat-card:hover{
+
+  transform: translateY(-12px);
+
+  box-shadow:
+    0 0 25px #ff00ff,
+    0 0 50px rgba(255,0,255,0.4);
+}
+
+.stat-card h2{
+
+  color: #00f7ff;
+
+  font-size: 50px;
+
+  margin-bottom: 15px;
+
+  text-shadow:
+    0 0 15px #00f7ff;
+}
+
+.stat-card p{
+
+  color: white;
+
+  letter-spacing: 2px;
+
+  font-size: 15px;
+}
+
+
+@media(max-width: 1000px){
+
+  .about-section{
+
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 80px 20px;
+  }
+
+  .about-left h1{
+    font-size: 50px;
+  }
+
+  .about-desc{
+    margin: auto;
+    margin-bottom: 40px;
+  }
+
+  .about-right{
+    width: 100%;
+  }
+}
+
+@media(max-width: 600px){
+
+  .about-right{
+    grid-template-columns: 1fr;
+  }
+
+  .about-left h1{
+    font-size: 40px;
+  }
+}

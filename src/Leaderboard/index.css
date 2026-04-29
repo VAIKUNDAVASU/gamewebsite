@@ -1,0 +1,173 @@
+.leaderboard-section{
+
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 100px 80px;
+
+  background:
+    linear-gradient(to bottom, #0b1023, #050816);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.leaderboard-title{
+
+  color: white;
+
+  font-size: 60px;
+
+  margin-bottom: 80px;
+
+  text-align: center;
+}
+
+.leaderboard-title span{
+
+  color: #00f7ff;
+
+  text-shadow:
+    0 0 10px #00f7ff,
+    0 0 20px #00f7ff,
+    0 0 40px #00f7ff;
+}
+
+.players-container{
+
+  width: 100%;
+  max-width: 1300px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 40px;
+}
+
+.player-card{
+
+  position: relative;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,0,255,0.3);
+
+  border-radius: 25px;
+
+  overflow: hidden;
+
+  text-align: center;
+
+  padding: 40px 25px;
+
+  backdrop-filter: blur(15px);
+
+  transition: 0.5s ease;
+
+  box-shadow:
+    0 0 15px rgba(255,0,255,0.15);
+}
+
+.player-card:hover{
+
+  transform: translateY(-15px);
+
+  box-shadow:
+    0 0 25px #ff00ff,
+    0 0 50px rgba(255,0,255,0.4);
+}
+
+.rank-badge{
+
+  position: absolute;
+
+  top: 20px;
+  left: 20px;
+
+  background: #00f7ff;
+
+  color: black;
+
+  font-weight: bold;
+
+  padding: 8px 16px;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 0 15px #00f7ff;
+}
+
+.player-card img{
+
+  width: 140px;
+  height: 140px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 4px solid #ff00ff;
+
+  margin-bottom: 25px;
+
+  box-shadow:
+    0 0 20px #ff00ff;
+}
+
+.player-card h2{
+
+  color: white;
+
+  font-size: 30px;
+
+  margin-bottom: 15px;
+}
+
+.xp{
+
+  color: #00f7ff;
+
+  font-size: 20px;
+
+  margin-bottom: 25px;
+
+  text-shadow:
+    0 0 10px #00f7ff;
+}
+
+.badge{
+
+  display: inline-block;
+
+  padding: 10px 25px;
+
+  border-radius: 30px;
+
+  background: rgba(255,0,255,0.15);
+
+  border: 1px solid #ff00ff;
+
+  color: #ff00ff;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  box-shadow:
+    0 0 15px rgba(255,0,255,0.3);
+}
+
+@media(max-width: 768px){
+
+  .leaderboard-section{
+    padding: 80px 20px;
+  }
+
+  .leaderboard-title{
+    font-size: 42px;
+  }
+}

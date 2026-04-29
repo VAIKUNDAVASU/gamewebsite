@@ -1,0 +1,208 @@
+.hero{
+
+  position: relative;
+
+  width: 100%;
+  height: 100vh;
+
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-video{
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  z-index: -2;
+}
+
+.overlay{
+
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.5),
+      rgba(5,8,22,0.9)
+    );
+
+  z-index: -1;
+}
+
+.hero-content{
+
+  text-align: center;
+
+  padding: 20px;
+
+  max-width: 900px;
+}
+
+.top-text{
+
+  color: #00f7ff;
+
+  font-size: 18px;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+    0 0 10px #00f7ff;
+}
+
+.hero-content h1{
+
+  color: white;
+
+  font-size: 100px;
+
+  line-height: 1.1;
+
+  margin-bottom: 25px;
+
+  text-shadow:
+    0 0 20px rgba(255,255,255,0.2);
+}
+
+.hero-content h1 span{
+
+  color: #ff00ff;
+
+  text-shadow:
+    0 0 10px #ff00ff,
+    0 0 20px #ff00ff,
+    0 0 40px #ff00ff;
+}
+.hero-desc{
+
+  color: #d8d8d8;
+
+  font-size: 20px;
+
+  line-height: 1.8;
+
+  margin-bottom: 40px;
+}
+
+.hero-buttons{
+
+  display: flex;
+  justify-content: center;
+
+  gap: 25px;
+}
+
+.play-btn{
+
+  padding: 16px 40px;
+
+  border: none;
+
+  background: #00f7ff;
+
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+
+  box-shadow:
+    0 0 20px #00f7ff;
+}
+
+.play-btn:hover{
+
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 35px #00f7ff,
+    0 0 70px #00f7ff;
+}
+
+.explore-btn{
+
+  padding: 16px 40px;
+
+  border: 2px solid #ff00ff;
+
+  background: transparent;
+
+  color: #ff00ff;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+
+  box-shadow:
+    0 0 15px #ff00ff;
+}
+
+.explore-btn:hover{
+
+  background: #ff00ff;
+
+  color: black;
+
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 35px #ff00ff,
+    0 0 70px #ff00ff;
+}
+@media(max-width: 900px){
+
+  .hero-content h1{
+    font-size: 60px;
+  }
+
+  .hero-desc{
+    font-size: 17px;
+  }
+
+  .hero-buttons{
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media(max-width: 500px){
+
+  .hero-content h1{
+    font-size: 42px;
+  }
+
+  .top-text{
+    font-size: 14px;
+  }
+
+  .hero-desc{
+    font-size: 15px;
+  }
+}
